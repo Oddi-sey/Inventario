@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Inventario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sistema de Administración de Inventario</h1>
+        <div class="formulario">
+            <input type="text" id="nombre" placeholder="Nombre del producto">
+            <input type="number" id="precio" placeholder="Precio">
+            <input type="number" id="cantidad" placeholder="Cantidad">
+            <button id="botonAgregar">Agregar</button>
+        </div>
+
+        <div class="buscar">
+            <input type="text" id="buscarProducto" placeholder="Buscar producto...">
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-body">
+            </tbody>
+
+        </table>
+        <div class="resumen">
+            <p>Total del Inventario:
+                <span id="totalInventario">Q 0.00</span>
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
